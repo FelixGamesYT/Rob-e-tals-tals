@@ -53,7 +53,8 @@ func set_bus_volumes(master: float, music: float, sfx: float, voice: float) -> v
 	_music_gain = music
 	_sfx_gain = sfx
 	_voice_gain = voice
-	_ambient_player.volume_db = linear_to_db(maxf(0.001, master * music * 0.55))
+	if _ambient_player:
+		_ambient_player.volume_db = linear_to_db(maxf(0.001, master * music * 0.55))
 
 func set_sector_ambience(sector_id: int) -> void:
 	match sector_id:
