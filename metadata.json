@@ -1,0 +1,8 @@
+{
+  "name": "COLD TRACE",
+  "description": "3D psychological sci-fi horror game set in an underground containment facility controlled by an unpredictable AI, built for Godot Engine 4 with a playable WebGL HTML adaptation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

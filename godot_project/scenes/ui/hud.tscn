@@ -1,0 +1,186 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud_controller.gd" id="1"]
+
+[node name="HUD" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="TopLeft" type="VBoxContainer" parent="Root"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 20.0
+offset_right = 520.0
+offset_bottom = 120.0
+mouse_filter = 2
+
+[node name="SectorLabel" type="Label" parent="Root/TopLeft"]
+layout_mode = 2
+text = "SECTOR 1"
+
+[node name="ObjectiveLabel" type="Label" parent="Root/TopLeft"]
+layout_mode = 2
+autowrap_mode = 2
+text = "Objective"
+
+[node name="DocsLabel" type="Label" parent="Root/TopLeft"]
+layout_mode = 2
+text = "Records: 0 / 5"
+
+[node name="Reticle" type="ColorRect" parent="Root"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -2.0
+offset_top = -2.0
+offset_right = 2.0
+offset_bottom = 2.0
+mouse_filter = 2
+color = Color(0.84, 0.9, 0.95, 0.8)
+
+[node name="CenterPrompt" type="Label" parent="Root"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = 20.0
+offset_right = 160.0
+offset_bottom = 52.0
+horizontal_alignment = 1
+text = ""
+
+[node name="DialogueBox" type="PanelContainer" parent="Root"]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -360.0
+offset_top = -120.0
+offset_right = 360.0
+offset_bottom = -24.0
+
+[node name="Margin" type="MarginContainer" parent="Root/DialogueBox"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="DialogueLabel" type="Label" parent="Root/DialogueBox/Margin"]
+layout_mode = 2
+autowrap_mode = 2
+horizontal_alignment = 1
+
+[node name="DocumentModal" type="PanelContainer" parent="Root"]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -280.0
+offset_top = -190.0
+offset_right = 280.0
+offset_bottom = 190.0
+
+[node name="VBox" type="VBoxContainer" parent="Root/DocumentModal"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="DocTitle" type="Label" parent="Root/DocumentModal/VBox"]
+layout_mode = 2
+
+[node name="DocBody" type="RichTextLabel" parent="Root/DocumentModal/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BtnCloseDoc" type="Button" parent="Root/DocumentModal/VBox"]
+layout_mode = 2
+text = "Close"
+
+[node name="PuzzleModal" type="PanelContainer" parent="Root"]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -240.0
+offset_top = -130.0
+offset_right = 240.0
+offset_bottom = 130.0
+
+[node name="VBox" type="VBoxContainer" parent="Root/PuzzleModal"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="PuzzleTitle" type="Label" parent="Root/PuzzleModal/VBox"]
+layout_mode = 2
+
+[node name="PuzzleHint" type="Label" parent="Root/PuzzleModal/VBox"]
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="PuzzleInput" type="LineEdit" parent="Root/PuzzleModal/VBox"]
+layout_mode = 2
+
+[node name="HBox" type="HBoxContainer" parent="Root/PuzzleModal/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BtnSubmit" type="Button" parent="Root/PuzzleModal/VBox/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Confirm"
+
+[node name="BtnCancel" type="Button" parent="Root/PuzzleModal/VBox/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Cancel"
+
+[node name="EndingModal" type="PanelContainer" parent="Root"]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -260.0
+offset_top = -150.0
+offset_right = 260.0
+offset_bottom = 150.0
+
+[node name="VBox" type="VBoxContainer" parent="Root/EndingModal"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="EndingTitle" type="Label" parent="Root/EndingModal/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="EndingBody" type="Label" parent="Root/EndingModal/VBox"]
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="BtnEndingMenu" type="Button" parent="Root/EndingModal/VBox"]
+layout_mode = 2
+text = "Main Menu"

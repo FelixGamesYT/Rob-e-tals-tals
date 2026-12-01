@@ -1,0 +1,56 @@
+keys,pt_BR,en
+GAME_TITLE,COLD TRACE,COLD TRACE
+GAME_SUBTITLE,SUBNÍVEL CRIOMÉTRICO // SETOR ZERO,CRYOMETRIC SUBLEVEL // SECTOR ZERO
+MENU_NEW_GAME,Novo Jogo,New Game
+MENU_CONTINUE,Continuar,Continue
+MENU_SETTINGS,Configurações,Settings
+MENU_CREDITS,Créditos,Credits
+MENU_QUIT,Sair,Quit
+MENU_FULLSCREEN_ON,Tela Cheia: Ligada,Fullscreen: On
+MENU_FULLSCREEN_OFF,Tela Cheia: Desligada,Fullscreen: Off
+PAUSE_TITLE,SISTEMA EM ESPERA,SYSTEM ON STANDBY
+PAUSE_RESUME,Continuar,Resume
+PAUSE_RESTART,Reiniciar Sessão,Restart Session
+PAUSE_MAIN_MENU,Voltar ao Menu,Return to Menu
+CONFIRM_RESTART,Descartar progresso atual e reiniciar na Contenção?,Discard current progress and restart in Containment?
+CONFIRM_MENU,Retornar ao menu inicial? O progresso salvo será mantido.,Return to title menu? Saved progress will be kept.
+CONFIRM_YES,Confirmar,Confirm
+CONFIRM_NO,Cancelar,Cancel
+SETTINGS_AUDIO,Áudio,Audio
+SETTINGS_GRAPHICS,Gráficos,Graphics
+SETTINGS_CONTROLS,Controles,Controls
+SETTINGS_ACCESSIBILITY,Acessibilidade,Accessibility
+SETTINGS_LANGUAGE,Idioma,Language
+SETTINGS_MASTER,Volume Geral,Master Volume
+SETTINGS_MUSIC,Música Ambiente,Ambient Music
+SETTINGS_SFX,Efeitos Sonoros,Sound Effects
+SETTINGS_VOICE,Voz da IA,AI Voice
+SETTINGS_QUALITY,Perfil Gráfico (Ref. Moto G06),Graphics Profile (Moto G06 Ref.)
+QUALITY_LOW,Baixo (Desempenho),Low (Performance)
+QUALITY_MEDIUM,Médio (Equilibrado),Medium (Balanced)
+QUALITY_HIGH,Alto (Qualidade),High (Quality)
+SETTINGS_RENDER_SCALE,Escala de Renderização,Render Scale
+SETTINGS_SHADOWS,Sombras Dinâmicas,Dynamic Shadows
+SETTINGS_SENSITIVITY,Sensibilidade da Câmera,Camera Sensitivity
+SETTINGS_INVERT_Y,Inverter Eixo Vertical,Invert Y Axis
+SETTINGS_SPRINT_TOGGLE,Corrida Alternada,Toggle Sprint
+SETTINGS_REDUCE_MOTION,Reduzir Movimento de Câmera,Reduce Camera Motion
+SETTINGS_SUBTITLES,Legendas,Subtitles
+SETTINGS_TEXT_SIZE,Tamanho do Texto,Text Size
+SETTINGS_REDUCE_FLASH,Reduzir Flashes e Interferência,Reduce Flashing & Glitches
+SETTINGS_TOUCH_CONTROLS,Controles Touch na Tela,On-Screen Touch Controls
+SETTINGS_FULLSCREEN,Modo Tela Cheia,Fullscreen Mode
+SETTINGS_BACK,Voltar,Back
+OBJ_S1,Restaure a energia de contenção no painel elétrico e libere a saída.,Restore containment power at the breaker panel and unlock the exit.
+OBJ_S2,Localize o código de 4 dígitos nos registros de Observação para abrir os Laboratórios.,Locate the 4-digit code in Observation logs to unlock the Labs.
+OBJ_S3,Estabilize as 3 válvulas criogênicas nos Laboratórios para liberar o acesso à Manutenção.,Stabilize the 3 cryogenic valves in the Labs to unlock Maintenance.
+OBJ_S4,Realinhe os 3 barramentos do duto principal na Manutenção para acessar o Núcleo Central.,Realign the 3 main conduit buses in Maintenance to access the Central Core.
+OBJ_S5,Acesse o Terminal do Núcleo Central e decida o destino do protocolo V.E.S.P.E.R.,Access the Central Core Terminal and decide the fate of protocol V.E.S.P.E.R.
+PROMPT_INTERACT,[E] Interagir, [E] Interact
+HUD_DOCS,Registros,Records
+HUD_SECTOR_1,SETOR 1 · CONTENÇÃO,SECTOR 1 · CONTAINMENT
+HUD_SECTOR_2,SETOR 2 · OBSERVAÇÃO,SECTOR 2 · OBSERVATION
+HUD_SECTOR_3,SETOR 3 · LABORATÓRIOS,SECTOR 3 · LABORATORIES
+HUD_SECTOR_4,SETOR 4 · MANUTENÇÃO,SECTOR 4 · MAINTENANCE
+HUD_SECTOR_5,SETOR 5 · NÚCLEO CENTRAL,SECTOR 5 · CENTRAL CORE
+HUD_SECRET,ÁREA RESTRITA · SERVIDORES,RESTRICTED · SERVER ARCHIVE

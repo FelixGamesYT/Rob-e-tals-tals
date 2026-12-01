@@ -1,0 +1,66 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/mobile_controls.gd" id="1"]
+
+[node name="MobileControls" type="CanvasLayer"]
+layer = 12
+script = ExtResource("1")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="MovePad" type="Panel" parent="Root"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 28.0
+offset_top = -188.0
+offset_right = 188.0
+offset_bottom = -28.0
+
+[node name="LookZone" type="Control" parent="Root"]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 0.5
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Buttons" type="HBoxContainer" parent="Root"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -240.0
+offset_top = -100.0
+offset_right = -24.0
+offset_bottom = -28.0
+theme_override_constants/separation = 12
+
+[node name="BtnSprint" type="Button" parent="Root/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SPRINT"
+
+[node name="BtnInteract" type="Button" parent="Root/Buttons"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "INTERACT"
+
+[node name="BtnPause" type="Button" parent="Root"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -96.0
+offset_top = 20.0
+offset_right = -24.0
+offset_bottom = 64.0
+text = "II"
